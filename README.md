@@ -26,4 +26,4 @@ https://www.allku.expert/firmar-un-comprobante-electronico-segun-los-parametros-
 //exec("java -Dfile.encoding=UTF-8 -jar QuijoteLuiFirmador-2.1.jar prueba001.xml firma1.p12 DAVID2100 SEC_DATA", $o);
 // java -Dfile.encoding=UTF-8 -jar firmador.jar prueba001.xml 2100701354001.p12 William2025T CORPNEWBEST
 
-William2025T
+Firmador de Kleine
